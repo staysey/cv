@@ -104,8 +104,6 @@ window.PORTFOLIO = {
         role: 'Frontend-разработчик',
         location: 'Минск, Беларусь',
         status: 'Открыта к предложениям',
-        headline: 'Фокус на интерфейсах.',
-        headlineAccent: 'Взгляд на систему целиком.',
         tagline:
           'Объединяю интерфейсы, API и бизнес-логику — от задачи до готовой функциональности.',
         summary:
@@ -371,8 +369,6 @@ window.PORTFOLIO = {
         role: 'Frontend Developer',
         location: 'Minsk, Belarus',
         status: 'Open to new roles',
-        headline: 'Frontend craft.',
-        headlineAccent: 'Fullstack perspective.',
         tagline:
           'I connect interfaces, APIs and business logic to deliver complete features.',
         summary:
