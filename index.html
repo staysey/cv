@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Анастасия Корбит — Frontend-разработчик</title>
+    <meta name="description" content="" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap"
+    />
+    <link rel="stylesheet" href="assets/base.css" />
+    <link rel="stylesheet" href="assets/night.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="sidebar__inner">
+          <div class="sidebar__top">
+            <span class="status" data-render="status"></span>
+            <div class="lang" role="group" data-render="lang-switcher" data-i18n-aria="ui.langLabel"></div>
+          </div>
+
+          <figure class="photo">
+            <img src="assets/photo.jpg" width="1024" height="1024" alt="" data-i18n-alt="hero.photoAlt" />
+          </figure>
+
+          <div class="sidebar__intro">
+            <h1 class="sidebar__name" data-i18n="hero.name"></h1>
+            <p class="sidebar__headline">
+              <span data-i18n="hero.headline"></span>
+              <span class="sidebar__headline-accent" data-i18n="hero.headlineAccent"></span>
+            </p>
+          </div>
+
+          <p class="sidebar__tagline" data-i18n="hero.tagline"></p>
+
+          <div class="sidebar__actions">
+            <button class="btn btn--primary btn--block" type="button" data-open="contact">
+              <span data-icon="send"></span><span data-i18n="ui.actions.contact"></span>
+            </button>
+            <button class="btn btn--ghost btn--block" type="button" data-open="cv">
+              <span data-icon="file"></span><span data-i18n="ui.actions.viewCv"></span>
+            </button>
+          </div>
+
+          <ul class="contact-links" data-render="contact-links"></ul>
+
+          <div class="sidebar__bottom">
+            <span class="location" data-render="location"></span>
+            <p class="sidebar__copy">© <span data-render="year"></span> <span data-i18n="ui.footer"></span></p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="main__bar">
+          <div class="tabs main__tabs" role="tablist" data-scroll-target="#content" data-i18n-aria="ui.nav.label">
+            <button class="tab" data-tab="projects">
+              <span class="tab__num">01</span><span data-i18n="ui.nav.projects"></span>
+            </button>
+            <button class="tab" data-tab="experience">
+              <span class="tab__num">02</span><span data-i18n="ui.nav.experience"></span>
+            </button>
+            <button class="tab" data-tab="about">
+              <span class="tab__num">03</span><span data-i18n="ui.nav.about"></span>
+            </button>
+          </div>
+        </div>
+
+        <section id="content" class="content">
+          <div data-panel="projects">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="ui.sections.projectsTitle"></h2>
+              <p class="section-lead" data-i18n="ui.sections.projectsLead"></p>
+            </div>
+            <div class="projects" data-render="projects"></div>
+          </div>
+
+          <div data-panel="experience">
+            <div class="section-head">
+              <h2 class="section-title" data-i18n="ui.sections.experienceTitle"></h2>
+              <p class="section-lead" data-i18n="ui.sections.experienceLead"></p>
+            </div>
+            <div data-render="experience"></div>
+          </div>
+
+          <div data-panel="about">
+            <div class="section-head">
+              <h2 class="section-title section-title--phrase" data-i18n="ui.sections.aboutTitle"></h2>
+            </div>
+            <div class="about" data-render="about"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="assets/content.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
